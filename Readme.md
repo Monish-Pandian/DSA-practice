@@ -1,7 +1,7 @@
 # 🚀 LeetCode Solutions — MONISH_PANDIAN
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-400-brightgreen?style=for-the-badge)
-![Java](https://img.shields.io/badge/Java-399%20Problems-orange?style=for-the-badge&logo=java)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-401-brightgreen?style=for-the-badge)
+![Java](https://img.shields.io/badge/Java-400%20Problems-orange?style=for-the-badge&logo=java)
 ![Rank](https://img.shields.io/badge/LeetCode%20Rank-649%2C044-blue?style=for-the-badge&logo=leetcode)
 ![50 Days](https://img.shields.io/badge/50%20Days%20Badge-2026-gold?style=for-the-badge)
 ![100 Days](https://img.shields.io/badge/100%20Days%20Badge-2026-gold?style=for-the-badge)
@@ -25,9 +25,9 @@
 | Difficulty | Count |
 |------------|-------|
 | 🟢 Easy    | 192 | 
-| 🟡 Medium  | 176 | 
+| 🟡 Medium  | 177 | 
 | 🔴 Hard    | 32 | 
-|**Total** | **400** |
+|**Total** | **401** |
 
 
 ---
